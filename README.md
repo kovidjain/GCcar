@@ -77,9 +77,10 @@ Controller ESP32
 | 65 mm robot wheel | 4 | Fits the BO motor shafts | [Product page](https://robu.in/product/smart-car-robot-plastic-tire-wheel/) |
 | HC-SR04 ultrasonic sensor | 1 | Detects obstacles in front of the car | [Product page](https://robu.in/product/ultrasonic-transceiver-module-hc-sr04/) |
 | 7.4 V, 2-cell battery pack | 1 | Powers the car | [Product page](https://robu.in/product/orange-2s-7-4v-2200mah-25c-lithium-polymer-battery-pack-lipo/) |
-| 3D-printed chassis parts | As needed | Holds the motors and electronics | [CAD files](3D%20Cad/The%20Nonchalant.step) |
+| 3D-printed chassis parts | 400gm | Holds the motors and electronics | [CAD files](3D%20Cad/The%20Nonchalant.step) |
 
 The links are examples for the parts used in this build; equivalent parts should work if their specifications match.
+[Download BOM spreadsheet](BOM.numbers)
 
 ## 3 Wiring
 
